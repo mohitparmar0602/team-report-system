@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Upload Tester</title>
+</head>
+<body style="font-family: sans-serif; padding: 40px;">
+    <h2>Upload a Team Report</h2>
+    
+    <form action="http://localhost:3000/upload-report" method="POST" enctype="multipart/form-data">
+        <label>Team ID:</label><br>
+        <input type="number" name="teamId" value="1" required><br><br>
+
+        <label>Employee ID:</label><br>
+        <input type="number" name="employeeId" value="1" required><br><br>
+
+        <label>Select File (Try a text file or PDF):</label><br>
+        <input type="file" name="file" required><br><br>
+
+        <button type="submit" style="padding: 10px 20px; background: #007bff; color: white; border: none; cursor: pointer;">
+            Upload to S3
+        </button>
+    </form>
+</body>
+</html>
